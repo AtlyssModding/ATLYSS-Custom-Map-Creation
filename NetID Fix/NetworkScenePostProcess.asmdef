@@ -1,0 +1,20 @@
+{
+    "name": "NetworkSceneProcessor",
+    "rootNamespace": "",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Mirror.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "ATLYSS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

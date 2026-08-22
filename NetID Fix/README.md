@@ -1,0 +1,1 @@
+Sourced from [**Atlyss-Modding-NetID-Fix**](https://github.com/FireNoobsta/Atlyss-Modding-NetID-Fix) under FireNoobsta's **MIT** license.
