@@ -1,5 +1,5 @@
 # README
-Go to the [**Wiki page**](https://github.com/AtlyssModding/ATLYSS-Custom-Map-Creation).\
+Go to the [**Wiki page**](https://github.com/AtlyssModding/ATLYSS-Custom-Map-Creation/wiki).\
 This is an ATLYSS Unity setup guide to create maps using [**MapLoader**](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/) by FireNoobsta. You'll need a similar Unity version as the current game version (`2022.3.62f2` as of **12026.a3**), if you have problems with installing refer to the [**Unity Support Help Center**](https://support.unity.com/hc/en-us/articles/28179325110548-I-can-t-download-the-Unity-Editor).
 
 This wiki repository is maintained aside [**ATLYSS Modding Resources**](https://github.com/AtlyssModding/ATLYSS-Modding-Resources) and will reference items from it.\
